@@ -1,1 +1,15 @@
-Welcome to the TMI wiki!
+# ¡BIENVENIDO A NUESTRO PROYECTO! #
+
+Este proyecto es nuestro trabajo final de la asignatura Tecnologías Multimedia e Interacción (TMI) de la Universidad Complutense de Madrid del Máster en Ingeniería Informática.
+
+
+
+Estamos comenzando a trabajar en él... Aún no hay mucha información disponible
+
+**Lo sentimos...**
+
+ ![Emoji un poco triste](http://bucket1.glanacion.com/anexos/fotos/53/tecnologia-2188253w100.png)
+
+
+De momento puedes ver la siguiente información:
+
