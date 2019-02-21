@@ -13,3 +13,5 @@ Estamos comenzando a trabajar en él... Aún no hay mucha información disponibl
 
 De momento puedes ver la siguiente información:
 
+* [Documento de concepto](https://github.com/rsantosb/TMI/wiki/Documento-de-concepto)
+
