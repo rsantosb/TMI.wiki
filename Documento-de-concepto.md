@@ -28,15 +28,15 @@ Este proyecto plantea la idea de que aprender cultura en nuestros museos sea má
 
 ### 1. Funcionalidades ###
 
-- Reconocimiento de cuadros:
+**- Reconocimiento de cuadros:**
 
 Esta será la funcionalidad principal de la aplicación. Empleando la cámara del dispositivo y "escanenado" el cuadro, la aplicación será capaz de mostrarnos información relevante sobre él como el título, el autor, la época, la técnica empleada y alguna anécdota del cuadro.
 
-- Mostrado de información con RA:
+**- Mostrado de información con RA:**
 
 Queremos hacer mucho más novedosa la lectura de la información proporcionada por la funcionalidad principal, de manera que podamos ver todo en la pantalla de nuestro dispositivo en el propio cuadro o en sus alrededores. Lo haremos mediante realidad aumentada. 
 
-- Personalización y diversión con los cuadros:
+**- Personalización y diversión con los cuadros:**
 
 Para hacer más divertido y "postureable" el descubrimiento y aprendizaje del arte. Queremos añadir mediante realidad aumentada filtros que podremos usar sobre los diferentes cuadros para por ejemplo vestir a la maja desnuda o maquillar a la Mona Lisa.
 
@@ -44,12 +44,25 @@ Para hacer más divertido y "postureable" el descubrimiento y aprendizaje del ar
 
 ### 2. Tecnologías empleadas ##
 
+**- Android Studio:**
+
 Para la implementación se hará uso del que es el IDE más usado para el desarrollo de aplicaciones Android, Android Studio. 
-Usando Android Studio y programando en Java, por ser un lenguaje orientado a objetos y por ser uno de los lenguajes más utilizados para el desarrollo de aplicaciones nativas en Android, empleamos dicho lenguaje al ser el lenguaje recomendado para programar en este sistema operativo.
-Por otro lado usaremos XML, un lenguaje basado en etiquetas, que nos ofrecerá muchas opciones para diseñar la interfaz gráfica de la aplicación, sin olvidar el uso de Material Design para la interfaz de usuario.
+
+- _Java_: Para programar utilizaremos el lenguaje Java por ser un lenguaje orientado a objetos y por ser uno de los lenguajes más utilizados para el desarrollo de aplicaciones nativas en Android, empleamos dicho lenguaje al ser el lenguaje recomendado para programar en este sistema operativo.
+- _XML_: Emplearemos XML, un lenguaje basado en etiquetas, que nos ofrecerá muchas opciones para diseñar la interfaz gráfica de la aplicación, sin olvidar el uso de **Material Design** para la interfaz de usuario.
+
+**- Google Cloud Vision:**
+
 Para la implementación del reconocimiento de imágenes usaremos la API de Google llamada Google Cloud Vision. Esto es debido a la potencia en cuanto a la clasificación de imágenes en las diferentes categorías que posee.
+
+
+**- Lends Studio Snapchat:**
+
 Para el desarrollo de los diferentes filtros que pueda utilizar el usuario se hará uso de la API Lends Studio Snapchat, debido a la multitud de filtros disponibles y la flexibilidad para usarlos.
-Y para finalizar, para mostrar la información mediante Realidad Aumentada, se conseguirá mediante la API de Google ARCore, por la compatibilidad con Android Studio y el soporte que nos presentan.
+
+**- Google ARCore:**
+
+Para mostrar la información mediante Realidad Aumentada, emplearemos la API de Google ARCore, por la compatibilidad con Android Studio y el soporte que nos presentan.
 
 
 ## Referencias ##
@@ -62,5 +75,9 @@ Y para finalizar, para mostrar la información mediante Realidad Aumentada, se c
 -> [API Google Realidad Aumentada](https://developers.google.com/ar/reference/)
 
 #### Motivación - Aplicaciones similares ####
+
+* **Shazam:**
+La aplicación móvil que averigua qué canción estás oyendo en este mismo momento.
+En cuestión de segundos nos dice el nombre de la canción y el autor.
 
 
