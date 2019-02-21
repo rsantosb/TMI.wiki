@@ -80,4 +80,8 @@ Para mostrar la información mediante Realidad Aumentada, emplearemos la API de 
 La aplicación móvil que averigua qué canción estás oyendo en este mismo momento.
 En cuestión de segundos nos dice el nombre de la canción y el autor.
 
+* **Smartify:**
+Escanee con su teléfono una obra de arte. La aplicación va a reconocer la imagen y usted será capaz de averiguar más sobre él inmediatamente en su teléfono.
+
+
 
