@@ -2,7 +2,7 @@
 
 Este proyecto es nuestro trabajo final de la asignatura Tecnologías Multimedia e Interacción (TMI) de la Universidad Complutense de Madrid del Máster en Ingeniería Informática.
 
-
+El proyecto se llama BUSHO.
 
 Estamos comenzando a trabajar en él... Aún no hay mucha información disponible
 
