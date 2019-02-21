@@ -43,3 +43,24 @@ Para hacer más divertido y "postureable" el descubrimiento y aprendizaje del ar
 
 
 ### 2. Tecnologías empleadas ##
+
+Para la implementación se hará uso del que es el IDE más usado para el desarrollo de aplicaciones Android, Android Studio. 
+Usando Android Studio y programando en Java, por ser un lenguaje orientado a objetos y por ser uno de los lenguajes más utilizados para el desarrollo de aplicaciones nativas en Android, empleamos dicho lenguaje al ser el lenguaje recomendado para programar en este sistema operativo.
+Por otro lado usaremos XML, un lenguaje basado en etiquetas, que nos ofrecerá muchas opciones para diseñar la interfaz gráfica de la aplicación, sin olvidar el uso de Material Design para la interfaz de usuario.
+Para la implementación del reconocimiento de imágenes usaremos la API de Google llamada Google Cloud Vision. Esto es debido a la potencia en cuanto a la clasificación de imágenes en las diferentes categorías que posee.
+Para el desarrollo de los diferentes filtros que pueda utilizar el usuario se hará uso de la API Lends Studio Snapchat, debido a la multitud de filtros disponibles y la flexibilidad para usarlos.
+Y para finalizar, para mostrar la información mediante Realidad Aumentada, se conseguirá mediante la API de Google ARCore, por la compatibilidad con Android Studio y el soporte que nos presentan.
+
+
+## Referencias ##
+
+#### Tecnologías ####
+-> [Google Cloud Vision](https://cloud.google.com/vision/?hl=es)
+
+-> [Lens Studio Snapchat](https://lensstudio.snapchat.com/lenses/)
+
+-> [API Google Realidad Aumentada](https://developers.google.com/ar/reference/)
+
+#### Motivación - Aplicaciones similares ####
+
+
