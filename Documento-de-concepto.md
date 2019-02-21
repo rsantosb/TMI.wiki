@@ -1,6 +1,5 @@
 # BUSHO #
 
-***
 ## Grupo 6 ##
 ### PARTICIPANTES: ###
 * Carlos Gavidia Ortiz
