@@ -77,7 +77,7 @@ Para mostrar la información mediante Realidad Aumentada, emplearemos la API de 
 - Creación del esqueleto del  proyecto en Android
     * Pantalla principal 
     * Pantalla cámara
-    * Información del cuadro… 
+    * Información del cuadro
     * Pantalla para filtros
 
 - Investigación de la API de Google Cloud Vision
@@ -98,10 +98,10 @@ Para mostrar la información mediante Realidad Aumentada, emplearemos la API de 
     * Mostrar la info recibida por API Cloud Vision mediante API ARcore
 
 - Investigación de la API Lens Snapchat
-    * Cómo hacer la realidad aumentada
+    * Cómo mostrar los filtros una vez reconocido el cuadro
 
 - Integración de la API Lens Snapchat
-    * Conseguir meter filtro a las imágenes...
+    * Conseguir mostrar el filtro a las imágenes
 
 ### 2. Análisis básico de riesgos ###
 
