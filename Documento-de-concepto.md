@@ -64,6 +64,91 @@ Para el desarrollo de los diferentes filtros que pueda utilizar el usuario se ha
 
 Para mostrar la información mediante Realidad Aumentada, emplearemos la API de Google ARCore, por la compatibilidad con Android Studio y el soporte que nos presentan.
 
+## Planificación ##
+
+### 1. Tareas por hitos ###
+
+#### Primer hito ####
+- Creación del documento de concepto
+- Creación de la presentación de la propuesta del proyecto
+
+#### Segundo hito #### 
+
+- Creación del esqueleto del  proyecto en Android
+    * Pantalla principal 
+    * Pantalla cámara
+    * Información del cuadro… 
+    * Pantalla para filtros
+
+- Investigación de la API de Google Cloud Vision
+    * Cómo enviar información
+    * Cómo recibir información
+
+- Integración de la API en la aplicación
+    * Conseguir identificar el cuadro (reconocerlo y enviarlo)
+    * Mostrar información por pantalla 
+
+- Investigación de la API de ARCore
+    * Cómo mostrar la info que queremos mediante RA
+    * Prueba mínima de mostrar la info RA
+
+#### Tercer hito #### 
+
+- Intergración de la API ARCore en la aplicación
+    * Mostrar la info recibida por API Cloud Vision mediante API ARcore
+
+- Investigación de la API Lens Snapchat
+    * Cómo hacer la realidad aumentada
+
+- Integración de la API Lens Snapchat
+    * Conseguir meter filtro a las imágenes...
+
+### 2. Análisis básico de riesgos ###
+
+Hemos podido distinguir una serie de riesgos mediante un análisis de su gravedad:
+
+#### **HIGH:** ####
+
+  * Falta de experiencia - personal: 
+
+A pesar de que tres de los componentes del grupo tienen conocimiento de desarrollo de aplicaciones, consideramos un riesgo grave que Rocío no sepa. 
+
+Por ello, se dedicará a tareas de documentación y diseño. Aunque estará presente y formará parte del desarrollo.
+
+  * Abandono de un miembro:
+
+Alguien de la plantilla abandona el proyecto antes de su finalización.
+
+En este caso vemos dos posibilidades, por un lado, podría incluirse a un nuevo miembro que sustituya la pérdida. Aunque esto puede incluir nuevos riesgos como la falta de comunicación y conocimiento, reduciendo la eficiencia de los miembros existentes. 
+Por otro lado, se podría asumir el reparto de las tareas de éste entre los miembros.
+
+ 
+#### **MEDIUM:** ####
+
+  * Requisitos incompletos:
+
+Consideramos un riesgo medio si al definir los requisitos y las funcionalidades hemos omitido alguno.
+
+Para afrontarlo, se ajustará el nuevo contenido para las semanas de contingencias con el fin de no retrasar otras partes del proyecto. 
+
+   * Lanzamiento de un producto similar:
+
+Podemos considerar un riesgo medio al lanzamiento en el mercado de un producto similar al nuestro.
+
+Destinamos parte del presupuesto a campañas de marketing y publicidad para ser conocidos mundialmente.
+
+#### **LOW:** ####
+
+   * Incertidumbre técnica y tecnologías desconocidas: 
+
+Es la primera vez que el equipo se enfrenta al desarrollo de un proyecto con estas herramientas. 
+Se necesitará mayor conocimiento sobre el área que se va a tratar y cómo realizar el proyecto de forma óptima.
+
+   * Planificación:
+
+Las tareas han sido organizadas de la manera más realista posible, pero el desconocimiento de las herramientas puede suponer problemas.
+
+Para ello, se cumplirá estrictamente el calendario acordado y se harán revisiones exhaustivas del producto en cada fase, para garantizar el cumplimiento de los tiempos.
 
 ## Referencias ##
 
