@@ -109,7 +109,7 @@ Hemos podido distinguir una serie de riesgos mediante un análisis de su graveda
 
 #### **HIGH:** ####
 
-  *** Falta de experiencia - personal: **
+  * ** Falta de experiencia - personal: **
 
 A pesar de que tres de los componentes del grupo tienen conocimiento de desarrollo de aplicaciones, consideramos un riesgo grave que Rocío no sepa. 
 
@@ -149,7 +149,7 @@ Este riego podría incrementar en base a la dificultad de la documentación que 
 
 #### **LOW:** ####
 
-   * **Incertidumbre técnica y tecnologías desconocidas: **
+   * **Incertidumbre técnica y tecnologías desconocidas:**
 
 Es la primera vez que el equipo se enfrenta al desarrollo de un proyecto con estas herramientas. 
 Se necesitará mayor conocimiento sobre el área que se va a tratar y cómo realizar el proyecto de forma óptima.
