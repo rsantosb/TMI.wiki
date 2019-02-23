@@ -153,11 +153,11 @@ Para ello, se cumplirá estrictamente el calendario acordado y se harán revisio
 ## Referencias ##
 
 #### Tecnologías ####
--> [Google Cloud Vision](https://cloud.google.com/vision/?hl=es)
+* [1] "API Google Cloud Vision" [Online]. Available:(https://cloud.google.com/vision/?hl=es) 
+* [2] "API Lens Studio Snapchat" [Online]. Available:(https://lensstudio.snapchat.com/lenses/) 
+* [3] "API Google Realidad Aumentada" [Online]. Available:(https://developers.google.com/ar/reference/) 
+* [4] "Guia de uso Android Studio" [Online]. Available:(https://developer.android.com/studio/intro) 
 
--> [Lens Studio Snapchat](https://lensstudio.snapchat.com/lenses/)
-
--> [API Google Realidad Aumentada](https://developers.google.com/ar/reference/)
 
 #### Motivación - Aplicaciones similares ####
 
