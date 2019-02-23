@@ -125,11 +125,16 @@ Por otro lado, se podría asumir el reparto de las tareas de éste entre los mie
  
 #### **MEDIUM:** ####
 
-  * Requisitos incompletos:
+  * Requisitos incompletos/nuevos:
 
-Consideramos un riesgo medio si al definir los requisitos y las funcionalidades hemos omitido alguno.
+Consideramos un riesgo medio si al definir los requisitos y las funcionalidades hemos omitido alguno, o tendremos que eliminar alguno de ello, por cuestión de tiempo.
 
-Para afrontarlo, se ajustará el nuevo contenido para las semanas de contingencias con el fin de no retrasar otras partes del proyecto. 
+Para afrontarlo, se ajustará el nuevo contenido para las semanas de contingencias con el fin de no retrasar otras partes del proyecto.
+  * Modificación del alcance del proyecto:
+
+Este riesgo ocurrirá en caso de no poder cumplir con el desarrollo completo de todas las funcionalidades del proyecto establecido al comienzo del mismo.
+Para ello acotaremos las funcionalidades para ajustarnos a las entregas de los hitos establecidos. 
+
 
    * Lanzamiento de un producto similar:
 
@@ -137,12 +142,18 @@ Podemos considerar un riesgo medio al lanzamiento en el mercado de un producto s
 
 Destinamos parte del presupuesto a campañas de marketing y publicidad para ser conocidos mundialmente.
 
+   * Poca documentación de una API:
+
+Para poder realizar el proyecto tendremos que contar con diversas API's, las cuáles se espera que haya buena documentación, ejemplos y/o tutoriales para entender como implementarla en nuestro proyecto.
+Este riego podría incrementar en base a la dificultad de la documentación que encontremos sobre dichas API's
+
 #### **LOW:** ####
 
    * Incertidumbre técnica y tecnologías desconocidas: 
 
 Es la primera vez que el equipo se enfrenta al desarrollo de un proyecto con estas herramientas. 
 Se necesitará mayor conocimiento sobre el área que se va a tratar y cómo realizar el proyecto de forma óptima.
+Este riesgo sobretodo incidiría en no entender el funcionamiento de una API de las que utilizamos o en no saber integrarla/s en nuestro proyecto.
 
    * Planificación:
 
