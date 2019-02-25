@@ -109,7 +109,7 @@ Hemos podido distinguir una serie de riesgos mediante un análisis de su graveda
 
 #### **HIGH:** ####
 
-  * ** Falta de experiencia - personal:**
+  * **Falta de experiencia - personal:**
 
 A pesar de que tres de los componentes del grupo tienen conocimiento de desarrollo de aplicaciones, consideramos un riesgo grave que Rocío no sepa. 
 
