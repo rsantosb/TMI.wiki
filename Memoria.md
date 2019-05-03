@@ -24,7 +24,7 @@ Para probar la Realidad Aumentada y los filtros, también se podrá probar desde
 Nuestra misión principal cuando comenzamos a desarrollar el proyecto, fue crear una aplicación Android que facilitara al usuario el reconocimiento de cuadros mediante la cámara del móvil. Como añadido también quisimos que la información que saliese del cuadro, se viera reflejada mediante Realidad Virtual. Y además añadir la opción de se pudieran poner filtros a los cuadros, algo similar a lo que hace la aplicación Snatchap. 
 
 Las implementaciones que quisimos realizar se basan en estas 3 funciones básicas:
-* Reconocedor de imágenes utilizando la API Google Cloud Visión.
+* Reconocedor de imágenes utilizando la API Google Cloud Visión, para ellos una vez se haga la foto, se comunica con dicha API para poder realizar la similitud en la base de datos de Google con la imagen que más parecido tenga, luego devolverñá la información en concreto.
 * Mostrar la información del cuadro mediante la API de de Google ARCore.
 * Realizar la función de flitros mediante la API Snatchap Developers
 
