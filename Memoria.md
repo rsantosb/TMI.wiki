@@ -72,3 +72,10 @@ El resultado se puede observar en la siguiente imagen, donde se puede ver la fot
 <img src="https://user-images.githubusercontent.com/47639466/57152217-1fc45b80-6dd3-11e9-9f85-e4d684a68a63.png" width="300" height="500" />
 <img src="https://user-images.githubusercontent.com/47639466/57152224-2226b580-6dd3-11e9-8dd2-b10b68c272b6.png" width="300" height="500" />
 
+Como se puede observar, en todo momento seguirá apareciendo el botón flotante, para poder seccionar otro cuadro.
+En caso de que repitamos el proceso anterior, y hagamos una foto a algo que no detecte que es un cuadro, se notificará al usuario como se puede ver en la siguiente imagen que se envía una foto negra:
+
+<img src="https://user-images.githubusercontent.com/47639466/57152379-a9742900-6dd3-11e9-8684-77679143564a.png" width="300" height="500" />
+<img src="https://user-images.githubusercontent.com/47639466/57152375-a5e0a200-6dd3-11e9-9b2a-db8ce451c442.png" width="300" height="500" />
+
+Para realizar este proceso, hemos combinado dos opciones al enviar la foto a la API de Google Cloud Visión. De esta manera, cuando se envié la foto, se comprueban los resultados mediante la función puntos de referencia (LandsMarks) y detección web (Web Detection), y si ambos resultados coinciden, querrá decir que es un posible cuadro, en caso contrario, detectamos que el usuario no ha hecho una foto al cuadro y se lo hacemos saber como hemos visto anteriormente.
