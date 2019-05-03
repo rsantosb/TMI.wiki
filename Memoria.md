@@ -79,3 +79,31 @@ En caso de que repitamos el proceso anterior, y hagamos una foto a algo que no d
 <img src="https://user-images.githubusercontent.com/47639466/57152375-a5e0a200-6dd3-11e9-9b2a-db8ce451c442.png" width="300" height="500" />
 
 Para realizar este proceso, hemos combinado dos opciones al enviar la foto a la API de Google Cloud Visión. De esta manera, cuando se envié la foto, se comprueban los resultados mediante la función puntos de referencia (LandsMarks) y detección web (Web Detection), y si ambos resultados coinciden, querrá decir que es un posible cuadro, en caso contrario, detectamos que el usuario no ha hecho una foto al cuadro y se lo hacemos saber como hemos visto anteriormente.
+
+#### Realidad Aumentada (ivan)
+
+#### Filtros de imágenes (paloma)
+
+### Problemas
+
+* **Reconocedor de imágenes**: aunque la mayoría de las ocasiones funciona correctamente, en algunas veces detecta el cuadro con otro nombre diferente. Aunque esto no es problema la ver el título del cuadro, si que lo es para devolver la información del cuadro. Debido a que dependemos de la información de la wikipedia para mostrar esa información, y en ocasiones no existe un artículo con el nombre devuelto. Lo malo es que no habría solución a esto último, habría que buscar una solución de contingencia como crear una base de datos, para que cuando reconozca el cuadro, dependiendo de los posibles nombres que pueda devolver la API del cuadro, buscar el cuadro en la base de datos y devolver la información directamente (para ello se debería haber insertado esa información a mano en la base de datos).
+
+### Organización
+
+La organización principal ha sido la división de tareas. Primero se analizó entre todos los integrantes todos los casos de uso que habría que realizar y se dividieron en 3 grandes bloques, reconocimiento del cuadro, realidad aumentada y filtros.
+Y cada uno de los integrantes realizó de manera independiente cada tarea, con el fin de no sobreescribir código y de que cada persona pudiera controlar y ejecutar su parte de código.
+
+Las tareas en un principio se añadieron en la plataforma GitHub con los issues correspondientes describiendo las tareas que se iban completando, sin embargo, al final como cada miembro tenía que realizar las tareas de manera independiente solo fue usado de manera informativa. Semanalmente se hacían reuniones para saber como se iba desarrollando el proyecto.
+
+### Conclusiones
+
+Como conclusión creemos que hemos realizado un gran trabajo, debido a que hemos conseguido desarrollar la mayor parte de todo lo que nos propusimos desde un inicio.
+A pesar de que nos encontramos con bastantes problemas a la hora de trabajar con las APIs, como la falta de documentación en cuanto a la API de filtros, o la de realidad aumentada, pero sobretodo a la falta de ejemplos que hay de ambos. Algunas de las funciones que queríamos desarrollar no están muy pulidas como queríamos, debido a la falta de tiempo final que tuvimos y a desconocimiento de las APIs, y que seguro que con más tiempo hubiéramos conseguido terminar todos los objetivos que nos propusimos.
+
+Para nosotros este proyecto, nos ha ayudado sobretodo a ampliar conocimientos en base a como integrar diferentes APIs a un mismo proyecto, y a adquirir conocimientos que en este momento son muy utilizados como el tema del reconocimiento o la realidad virtual.
+
+También nos hemos organizado muy bien durante el desarrollo de este, debido a que teníamos muy bien definido que partes tenía que hacer cada uno y como hacerlo. Como nos dividimos las tareas conseguimos que nadie pisara el trabajo del otro, y esto facilitó el desarrollo continuo del proyecto, además de ayudarnos entre todos cuando había cierto desconocimiento sobre algún aspecto.
+
+A día de hoy la aplicación reconoce correctamente los cuadros, por lo que el objetivo principal estaría cubierto, y en cuanto a los objetivos secundarios que pusimos como la realidad virtual y los filtros también aunque no esta el estado que imaginábamos que conseguiriamos. Pero con más tiempo hubiéramos conseguido un mejor alcance del proyecto.
+
+En resumen, creemos que hemos conseguido los objetivos que nos propusimos, aunque con más tiempo y enfocando el proyecto con otras APIs, o con una base de datos con nuestros propios datos hubiéramos conseguido tener mejores resultados y subsanar mejor los problemas que se nos presentaron.
