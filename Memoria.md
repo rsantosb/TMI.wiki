@@ -59,3 +59,16 @@ Si en la pantalla principal mostrada anteriormente, se pulsa el botón de recono
 <img src="https://user-images.githubusercontent.com/47639466/57151650-bdb72680-6dd1-11e9-9c1f-a3b649acbd75.png" width="300" height="500" />
 <img src="https://user-images.githubusercontent.com/47639466/57151713-e2130300-6dd1-11e9-8dd4-24970a27a24f.png" width="300" height="500" />
 
+Si por ejemplo selecciona la cámara, se abrirá la cámara del dispositivo móvil para ello se tendrá que haber dado permiso a la aplicación a permitir a acceder a la cámara del móvil:
+A continuación se tomará la foto del cuadro, respetando el brillo, y el enfoque de la foto para optimizar el reconocimiento del cuadro:
+
+<img src="https://user-images.githubusercontent.com/47639466/57151915-5fd70e80-6dd2-11e9-8c2a-3de600f42c6e.png" width="300" height="500" />
+
+Una vez se haya hecho la foto, se convertirá en un mapa de bits, y se enviará a la API de Google Cloud Visión, para que pueda categorizar la foto. Tras el reconocimiento, devolverá un JSON con diferentes resultados, y puntuaciones de todos ellos. Nosotros mostramos el que más puntuación tenga, debido a que este suele ser el resultado que más acierto suele tener.
+Después de conseguir el resultado, devolvemos mediante WebView la página de la wikipedia buscando en ella dicho resultado seleccionado.
+El resultado se puede observar en la siguiente imagen, donde se puede ver la foto que hemos realizado, el nombre del cuadro y toda la información de este, pudiendo bajar en la pantalla debido a la mucha información que se posee:
+
+<img src="https://user-images.githubusercontent.com/47639466/57152214-1c30d480-6dd3-11e9-9ca2-87f82d47fdd1.png" width="300" height="500" />
+<img src="https://user-images.githubusercontent.com/47639466/57152217-1fc45b80-6dd3-11e9-9f85-e4d684a68a63.png" width="300" height="500" />
+<img src="https://user-images.githubusercontent.com/47639466/57152224-2226b580-6dd3-11e9-8dd2-b10b68c272b6.png" width="300" height="500" />
+
