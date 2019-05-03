@@ -49,7 +49,8 @@ Cuando el usuario inicia la aplicación, podrá observar las dos funcionalidades
 Más adelante de desarrollará, más en profundidad ambas funcionalidades.
 Como se puede observar en la siguiente imagen, este será el aspecto de la pantalla principal, mostrando claramente ambas funcionalidades para que interactue el usuario de una forma los más intuitiva posible.
 Para favorecer visualmente al usuario se han añadido colores, fondos y tipografías especiales para dar un aspecto más cercano al usuario:
-![Screenshot_2019-05-03-17-55-29-936_tmi busho](https://user-images.githubusercontent.com/47639466/57150934-e3dbc700-6dcf-11e9-83a5-aeaacf94da10.png)
+
+<img src="https://user-images.githubusercontent.com/47639466/57150934-e3dbc700-6dcf-11e9-83a5-aeaacf94da10.png" width="300" height="500" />
 
  
 
