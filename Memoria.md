@@ -2,24 +2,24 @@
 
 ## GRUPO 06
 
-### Autores:
+### Autores
 
 * Carlos Gavidia Ortiz
 * Iván Monterrubio Cerezo
 * Rocío Santos Buitrago
 * Paloma Gutiérrez Merino
 
-### Introducción:
+### Introducción
 
 Busho es una aplicación para móvil Android, nativa, su misión es poder reconocer y dar información de un cuadro al usuario que la use. Para ello una vez abierta la aplicación, se apuntará al cuadro en cuestión con la cámara del móvil, y automáticamente reconocerá que cuadro es, dando información sobre el cuadro, el pintor... Su ámbito de aplicación idóneo son los museos, pero se puede usar en cualquier otro lugar que haya un cuadro al que poder apuntar con la cámara del móvil. También se podrá seleccionar una foto de la galería del móvil para su reconocimiento.
 Pero esta aplicación no solo reconocerá el cuadro, también sacará la información de este mediante Realidad Virtual, dando una experiencia superior que solo mostrándolo en el móvil. Por último también habrá una función de juego en la aplicación, ya que se podrá poner filtros (similar a Snatchap), al cuadro que se esté apuntando, haciendo así una aplicación educativa, a la par que divertida. 
 
-### ¿Cómo instalar la aplicación?:
+### ¿Cómo instalar la aplicación?
 
 Para poder instalar nuestra aplicación es necesario instalar el framework de diseño de aplicaciones Android, **Android Studio**, una vez instalado habrá que abrir el proyecto que se puede descargar desde el GitHub, y conectar el móvil al ordenador con un cable USB, a continuación ejecutar el proyecto en el móvil. Con esto se podrá probar el reconocedor de cuadros.
 Para probar la Realidad Aumentada y los filtros, también se podrá probar desde el móvil pero es fundamental que dicho móvil tenga una API mayor a 26 y sea Android 6.0 o superior. Si no será necesario crear un emulador en Android Studio y probar esos casos de uso en dicho emulador. Pero para ello es necesario que ese emulador tenga una API mayor que 26.
 
-### Misión principal del proyecto:
+### Misión principal del proyecto
 
 Nuestra misión principal cuando comenzamos a desarrollar el proyecto, fue crear una aplicación Android que facilitara al usuario el reconocimiento de cuadros mediante la cámara del móvil. Como añadido también quisimos que la información que saliese del cuadro, se viera reflejada mediante Realidad Virtual. Y además añadir la opción de se pudieran poner filtros a los cuadros, algo similar a lo que hace la aplicación Snatchap. 
 
@@ -31,6 +31,25 @@ Las implementaciones que quisimos realizar se basan en estas 3 funciones básica
 Al desarrollar una aplicación Android se facilita la interacción del usuario con la aplicación debido a que nuestra propia app sugiere al usuario las funcionalidades que puede hacer, mediante botones intuitivos.
 Más adelante se desarrollará las funcionalidades en profundidad.
 
+### Implementación
+
+Para realizar el proyecto, se decidió hacer uso del framework Android Studio, debido al conocimiento de su uso. Android Studio, es la plataforma más utilizada para el desarrollo de este tipo de aplicaciones en lenguaje Java. Además cuenta con un emulador integrado para poder probar la aplicación desarrollada.
+Además también cuenta con un desarrollador de pantallas de Android para facilitar la interacción con el usuario, como por ejemplo para poner botones, cuadros de texto... en la pantalla de la aplicación.
+
+Para poder reconocer las imágenes lo hicimos mediante la API Google Cloud Visión utilizando tanto puntos de referencia como detección de páginas web, para poder determinar si la foto se trata de un cuadro o no.
+Con esa consulta, utilizamos JSON para poder recibir la información del cuadro una vez se haya enviado la imagen (que se envían mediante un mapa de bits), y luego tratando ese JSON más tarde.
+(completar ivan y paloma con lo vuestro)
+
+### Casos de uso
+
+Cuando el usuario inicia la aplicación, podrá observar las dos funcionalidades principales:
+* **Filtros**: donde podrá poner filtros, como en la aplicación Snatchap, encima de los cuadros mediante la cámara.
+* **Reconocedor de cuadros**: la funcionalidad principal, donde a partir de una imagen mostrará la información de dicho cuadro.
+
+Más adelante de desarrollará, más en profundidad ambas funcionalidades.
+Como se puede observar en la siguiente imagen, este será el aspecto de la pantalla principal, mostrando claramente ambas funcionalidades para que interactue el usuario de una forma los más intuitiva posible.
+Para favorecer visualmente al usuario se han añadido colores, fondos y tipografías especiales para dar un aspecto más cercano al usuario:
 
 
+ 
 
