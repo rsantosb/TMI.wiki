@@ -52,5 +52,10 @@ Para favorecer visualmente al usuario se han añadido colores, fondos y tipograf
 
 <img src="https://user-images.githubusercontent.com/47639466/57150934-e3dbc700-6dcf-11e9-83a5-aeaacf94da10.png" width="300" height="500" />
 
- 
+#### Reconocedor de cuadros
+
+Si en la pantalla principal mostrada anteriormente, se pulsa el botón de reconocedor, la aplicación te redirigirá a la pantalla de a continuación, en donde a habrá un botón flotante abajo a la derecha, para poder seccionar la foto que se va a tomar con la cámara o seleccionar una foto de la galería del propio móvil:
+
+<img src="https://user-images.githubusercontent.com/47639466/57151650-bdb72680-6dd1-11e9-9c1f-a3b649acbd75.png" width="300" height="500" />
+<img src="https://user-images.githubusercontent.com/47639466/57151713-e2130300-6dd1-11e9-8dd4-24970a27a24f.png" width="300" height="500" />
 
