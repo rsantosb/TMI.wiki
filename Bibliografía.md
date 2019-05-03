@@ -1,5 +1,3 @@
-## Bibliografía
-
 ### Guia de uso Android Studio:
 https://developer.android.com/studio/intro
 
