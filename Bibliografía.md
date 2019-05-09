@@ -20,4 +20,7 @@ https://www.programcreek.com/java-api-examples/index.php?api=com.google.api.serv
 https://lensstudio.snapchat.com/lenses/
 
 ### API Google Realidad Aumentada:
-https://developers.google.com/ar/reference/
+https://developers.google.com/ar/
+https://github.com/google-ar/arcore-android-sdk/tree/master/samples
+https://medium.freecodecamp.org/how-to-build-an-augmented-reality-android-app-with-arcore-and-android-studio-43e4676cb36f
+https://heartbeat.fritz.ai/build-you-first-android-ar-app-with-arcore-and-sceneform-in-5-minutes-af02dc56efd6
