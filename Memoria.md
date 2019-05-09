@@ -12,60 +12,60 @@
 ### Introducción
 
 Busho es una aplicación para móvil Android, nativa, su misión es poder reconocer y dar información de un cuadro al usuario que la use. Para ello una vez abierta la aplicación, se apuntará al cuadro en cuestión con la cámara del móvil, y automáticamente reconocerá que cuadro es, dando información sobre el cuadro, el pintor... Su ámbito de aplicación idóneo son los museos, pero se puede usar en cualquier otro lugar que haya un cuadro al que poder apuntar con la cámara del móvil. También se podrá seleccionar una foto de la galería del móvil para su reconocimiento.
-Pero esta aplicación no solo reconocerá el cuadro, también sacará la información de este mediante Realidad Virtual, dando una experiencia superior que solo mostrándolo en el móvil. Por último también habrá una función de juego en la aplicación, ya que se podrá poner filtros (similar a Snatchap), al cuadro que se esté apuntando, haciendo así una aplicación educativa, a la par que divertida. 
+Pero esta aplicación no solo reconocerá el cuadro, también sacará la información de este mediante Realidad Virtual, dando una experiencia superior que solo mostrándolo en el móvil. Por último, también habrá una función de juego en la aplicación, ya que se podrá poner filtros (similar a Snapchat), al cuadro que se esté apuntando, haciendo así una aplicación educativa, a la par que divertida. 
 
 ### ¿Cómo instalar la aplicación?
 
-Para poder instalar nuestra aplicación es necesario instalar el framework de diseño de aplicaciones Android, **Android Studio**, una vez instalado habrá que abrir el proyecto que se puede descargar desde el GitHub, y conectar el móvil al ordenador con un cable USB, a continuación ejecutar el proyecto en el móvil. Con esto se podrá probar el reconocedor de cuadros.
-Para probar la Realidad Aumentada y los filtros, también se podrá probar desde el móvil pero es fundamental que dicho móvil tenga una API mayor a 26 y sea Android 6.0 o superior. Si no será necesario crear un emulador en Android Studio y probar esos casos de uso en dicho emulador. Pero para ello es necesario que ese emulador tenga una API mayor que 26.
+Para poder instalar nuestra aplicación es necesario instalar el framework de diseño de aplicaciones Android, **Android Studio**. Una vez instalado, habrá que abrir el proyecto, que se puede descargar desde GitHub, y conectar el móvil al ordenador con un cable USB. A continuación, ejecutar el proyecto en el móvil. Con esto se podrá probar el reconocedor de cuadros.
+La Realidad Aumentada y los filtros también se podrán probar desde el móvil pero es fundamental que dicho móvil tenga una API mayor a 24 y sea Android 7.0 o superior. Si no, será necesario crear un emulador en Android Studio y probar esos casos de uso en dicho emulador. Pero para ello es necesario que el emulador tenga una API mayor que 24.
 
 ### Misión principal del proyecto
 
-Nuestra misión principal cuando comenzamos a desarrollar el proyecto, fue crear una aplicación Android que facilitara al usuario el reconocimiento de cuadros mediante la cámara del móvil. Como añadido también quisimos que la información que saliese del cuadro, se viera reflejada mediante Realidad Virtual. Y además añadir la opción de se pudieran poner filtros a los cuadros, algo similar a lo que hace la aplicación Snatchap. 
+Nuestra misión principal cuando comenzamos a desarrollar el proyecto fue crear una aplicación Android que facilitara al usuario el reconocimiento de cuadros mediante la cámara del móvil. Como añadido, también quisimos que la información que saliese del cuadro se viera reflejada mediante Realidad Virtual, además de añadir la opción de se pudieran poner filtros a los cuadros, algo similar a lo que hace la aplicación Snapchat. 
 
 Las implementaciones que quisimos realizar se basan en estas 3 funciones básicas:
-* Reconocedor de imágenes utilizando la API Google Cloud Visión, para ellos una vez se haga la foto, se comunica con dicha API para poder realizar la similitud en la base de datos de Google con la imagen que más parecido tenga, luego devolverñá la información en concreto.
-* Mostrar la información del cuadro mediante la API de de Google ARCore.
-* Realizar la función de flitros mediante la API Snatchap Developers
+* Reconocedor de imágenes utilizando la API Google Cloud Vision. Para ello, una vez se haga la foto, la app se comunica con dicha API para poder comparar la similitud en la base de datos de Google con la imagen enviada, devolviendo la API la que más parecido tenga junto a la información del cuadro en concreto.
+* Mostrar la información del cuadro mediante Realidad Aumentada con la API de de Google ARCore.
+* Realizar la función de flitros mediante la API Snapchat Developers.
 
 Al desarrollar una aplicación Android se facilita la interacción del usuario con la aplicación debido a que nuestra propia app sugiere al usuario las funcionalidades que puede hacer, mediante botones intuitivos.
 Más adelante se desarrollará las funcionalidades en profundidad.
 
 ### Implementación
 
-Para realizar el proyecto, se decidió hacer uso del framework Android Studio, debido al conocimiento de su uso. Android Studio, es la plataforma más utilizada para el desarrollo de este tipo de aplicaciones en lenguaje Java. Además cuenta con un emulador integrado para poder probar la aplicación desarrollada.
-Además también cuenta con un desarrollador de pantallas de Android para facilitar la interacción con el usuario, como por ejemplo para poner botones, cuadros de texto... en la pantalla de la aplicación.
+Para realizar el proyecto se decidió hacer uso del framework Android Studio, debido al conocimiento de su uso. Android Studio es la plataforma más utilizada para el desarrollo de este tipo de aplicaciones en lenguaje Java. Además, cuenta con un emulador integrado para poder probar la aplicación desarrollada.
+También cuenta con un desarrollador de la interfaz de usuario para facilitar la interacción con el usuario, como por ejemplo para poner botones, cuadros de texto, etc., en la pantalla de la aplicación.
 
-Para poder reconocer las imágenes lo hicimos mediante la API Google Cloud Visión utilizando tanto puntos de referencia como detección de páginas web, para poder determinar si la foto se trata de un cuadro o no.
-Con esa consulta, utilizamos JSON para poder recibir la información del cuadro una vez se haya enviado la imagen (que se envían mediante un mapa de bits), y luego tratando ese JSON más tarde.
+Para poder reconocer las imágenes lo hicimos mediante la API Google Cloud Vision utilizando tanto puntos de referencia como detección de páginas web, para poder determinar si la foto se trata de un cuadro o no.
+Con esa consulta, utilizamos JSON para poder recibir la información del cuadro una vez se haya enviado la imagen (que se envía mediante un mapa de bits), y luego tratando ese JSON más tarde.
 (completar ivan y paloma con lo vuestro)
 
 ### Casos de uso
 
 Cuando el usuario inicia la aplicación, podrá observar las dos funcionalidades principales:
-* **Filtros**: donde podrá poner filtros, como en la aplicación Snatchap, encima de los cuadros mediante la cámara.
+* **Filtros**: donde podrá poner filtros, como en la aplicación Snapchat, encima de los cuadros mediante la cámara.
 * **Reconocedor de cuadros**: la funcionalidad principal, donde a partir de una imagen mostrará la información de dicho cuadro.
 
-Más adelante de desarrollará, más en profundidad ambas funcionalidades.
-Como se puede observar en la siguiente imagen, este será el aspecto de la pantalla principal, mostrando claramente ambas funcionalidades para que interactue el usuario de una forma los más intuitiva posible.
+Más adelante de desarrollarán más en profundidad ambas funcionalidades.
+Como se puede observar en la siguiente imagen, este será el aspecto de la pantalla principal, mostrando claramente ambas funcionalidades para que interactúe el usuario de una forma lo más intuitiva posible.
 Para favorecer visualmente al usuario se han añadido colores, fondos y tipografías especiales para dar un aspecto más cercano al usuario:
 
 <img src="https://user-images.githubusercontent.com/47639466/57150934-e3dbc700-6dcf-11e9-83a5-aeaacf94da10.png" width="300" height="500" />
 
 #### Reconocedor de cuadros
 
-Si en la pantalla principal mostrada anteriormente, se pulsa el botón de reconocedor, la aplicación te redirigirá a la pantalla de a continuación, en donde a habrá un botón flotante abajo a la derecha, para poder seccionar la foto que se va a tomar con la cámara o seleccionar una foto de la galería del propio móvil:
+Si en la pantalla principal mostrada anteriormente se pulsa el botón de reconocedor, la aplicación te redirigirá a la pantalla de a continuación, en donde a habrá un botón flotante abajo a la derecha para poder seccionar la foto que se va a tomar con la cámara o seleccionar una foto de la galería del propio móvil:
 
 <img src="https://user-images.githubusercontent.com/47639466/57151650-bdb72680-6dd1-11e9-9c1f-a3b649acbd75.png" width="300" height="500" />
 <img src="https://user-images.githubusercontent.com/47639466/57151713-e2130300-6dd1-11e9-8dd4-24970a27a24f.png" width="300" height="500" />
 
-Si por ejemplo selecciona la cámara, se abrirá la cámara del dispositivo móvil para ello se tendrá que haber dado permiso a la aplicación a permitir a acceder a la cámara del móvil:
+Si por ejemplo selecciona la cámara, se abrirá la cámara del dispositivo móvil. Para ello se tendrá que haber dado permiso a la aplicación a permitir a acceder a la cámara del móvil.
 A continuación se tomará la foto del cuadro, respetando el brillo, y el enfoque de la foto para optimizar el reconocimiento del cuadro:
 
 <img src="https://user-images.githubusercontent.com/47639466/57151915-5fd70e80-6dd2-11e9-8c2a-3de600f42c6e.png" width="300" height="500" />
 
-Una vez se haya hecho la foto, se convertirá en un mapa de bits, y se enviará a la API de Google Cloud Visión, para que pueda categorizar la foto. Tras el reconocimiento, devolverá un JSON con diferentes resultados, y puntuaciones de todos ellos. Nosotros mostramos el que más puntuación tenga, debido a que este suele ser el resultado que más acierto suele tener.
-Después de conseguir el resultado, devolvemos mediante WebView la página de la wikipedia buscando en ella dicho resultado seleccionado.
+Una vez se haya hecho la foto se convertirá en un mapa de bits y se enviará a la API de Google Cloud Vision para que pueda categorizar la foto. Tras el reconocimiento, devolverá un JSON con diferentes resultados y puntuaciones de todos ellos. Nosotros mostramos el que más puntuación tenga, debido a que este suele ser el resultado que más acierto suele tener.
+Después de conseguir el resultado devolvemos mediante WebView la página de la wikipedia buscando en ella dicho resultado seleccionado.
 El resultado se puede observar en la siguiente imagen, donde se puede ver la foto que hemos realizado, el nombre del cuadro y toda la información de este, pudiendo bajar en la pantalla debido a la mucha información que se posee:
 
 <img src="https://user-images.githubusercontent.com/47639466/57152214-1c30d480-6dd3-11e9-9ca2-87f82d47fdd1.png" width="300" height="500" />
@@ -73,12 +73,12 @@ El resultado se puede observar en la siguiente imagen, donde se puede ver la fot
 <img src="https://user-images.githubusercontent.com/47639466/57152224-2226b580-6dd3-11e9-8dd2-b10b68c272b6.png" width="300" height="500" />
 
 Como se puede observar, en todo momento seguirá apareciendo el botón flotante, para poder seccionar otro cuadro.
-En caso de que repitamos el proceso anterior, y hagamos una foto a algo que no detecte que es un cuadro, se notificará al usuario como se puede ver en la siguiente imagen que se envía una foto negra:
+En caso de que repitamos el proceso anterior, y hagamos una foto a algo que no detecte que es un cuadro, se notificará al usuario como se puede ver en la siguiente imagen que se envía una foto en negro:
 
 <img src="https://user-images.githubusercontent.com/47639466/57152379-a9742900-6dd3-11e9-8684-77679143564a.png" width="300" height="500" />
 <img src="https://user-images.githubusercontent.com/47639466/57152375-a5e0a200-6dd3-11e9-9b2a-db8ce451c442.png" width="300" height="500" />
 
-Para realizar este proceso, hemos combinado dos opciones al enviar la foto a la API de Google Cloud Visión. De esta manera, cuando se envié la foto, se comprueban los resultados mediante la función puntos de referencia (LandsMarks) y detección web (Web Detection), y si ambos resultados coinciden, querrá decir que es un posible cuadro, en caso contrario, detectamos que el usuario no ha hecho una foto al cuadro y se lo hacemos saber como hemos visto anteriormente.
+Para realizar este proceso, hemos combinado dos opciones al enviar la foto a la API de Google Cloud Vision. De esta manera, cuando se envíe la foto, se comprueban los resultados mediante la función puntos de referencia (LandsMarks) y detección web (Web Detection), y si ambos resultados coinciden, querrá decir que es un posible cuadro, en caso contrario, detectamos que el usuario no ha hecho una foto al cuadro y se lo hacemos saber como hemos visto anteriormente.
 
 #### Realidad Aumentada (ivan)
 
@@ -86,7 +86,7 @@ Para realizar este proceso, hemos combinado dos opciones al enviar la foto a la 
 
 ### Problemas
 
-* **Reconocedor de imágenes**: aunque la mayoría de las ocasiones funciona correctamente, en algunas veces detecta el cuadro con otro nombre diferente. Aunque esto no es problema la ver el título del cuadro, si que lo es para devolver la información del cuadro. Debido a que dependemos de la información de la wikipedia para mostrar esa información, y en ocasiones no existe un artículo con el nombre devuelto. Lo malo es que no habría solución a esto último, habría que buscar una solución de contingencia como crear una base de datos, para que cuando reconozca el cuadro, dependiendo de los posibles nombres que pueda devolver la API del cuadro, buscar el cuadro en la base de datos y devolver la información directamente (para ello se debería haber insertado esa información a mano en la base de datos).
+* **Reconocedor de imágenes**: aunque en la mayoría de las ocasiones funciona correctamente, algunas veces detecta el cuadro con otro nombre diferente. Aunque esto no es problema al ver el título del cuadro, si que lo es para devolver la información del cuadro, debido a que dependemos de la información de la wikipedia para mostrar esa información y en ocasiones no existe un artículo con el nombre devuelto. Lo malo es que no habría solución a esto último, habría que buscar una solución de contingencia como crear una base de datos, para que cuando reconozca el cuadro, dependiendo de los posibles nombres que pueda devolver la API del cuadro, buscar el cuadro en la base de datos y devolver la información directamente (para ello se debería haber insertado esa información a mano en la base de datos).
 
 ### Organización
 
@@ -98,12 +98,12 @@ Las tareas en un principio se añadieron en la plataforma GitHub con los issues 
 ### Conclusiones
 
 Como conclusión creemos que hemos realizado un gran trabajo, debido a que hemos conseguido desarrollar la mayor parte de todo lo que nos propusimos desde un inicio.
-A pesar de que nos encontramos con bastantes problemas a la hora de trabajar con las APIs, como la falta de documentación en cuanto a la API de filtros, o la de realidad aumentada, pero sobretodo a la falta de ejemplos que hay de ambos. Algunas de las funciones que queríamos desarrollar no están muy pulidas como queríamos, debido a la falta de tiempo final que tuvimos y a desconocimiento de las APIs, y que seguro que con más tiempo hubiéramos conseguido terminar todos los objetivos que nos propusimos.
+Encontramos con bastantes problemas a la hora de trabajar con las APIs, como la falta de documentación en cuanto a la API de filtros o la de realidad aumentada, pero sobre todo, la falta de ejemplos que hay de ambos. Aunque es cierto que algunas de las funciones que queríamos desarrollar no están tan pulidas como queríamos, debido a la falta de tiempo final que tuvimos y a desconocimiento de las APIs, estamos seguros de que con más tiempo hubiéramos conseguido terminar todos los objetivos que nos propusimos.
 
-Para nosotros este proyecto, nos ha ayudado sobretodo a ampliar conocimientos en base a como integrar diferentes APIs a un mismo proyecto, y a adquirir conocimientos que en este momento son muy utilizados como el tema del reconocimiento o la realidad virtual.
+Para nosotros este proyecto, nos ha ayudado sobretodo a ampliar conocimientos en base a cómo integrar diferentes APIs a un mismo proyecto y a adquirir conocimientos que en este momento son muy utilizados como el tema del reconocimiento o la realidad virtual.
 
-También nos hemos organizado muy bien durante el desarrollo de este, debido a que teníamos muy bien definido que partes tenía que hacer cada uno y como hacerlo. Como nos dividimos las tareas conseguimos que nadie pisara el trabajo del otro, y esto facilitó el desarrollo continuo del proyecto, además de ayudarnos entre todos cuando había cierto desconocimiento sobre algún aspecto.
+También nos hemos organizado muy bien durante el desarrollo de este, debido a que teníamos muy bien definido qué partes tenía que hacer cada uno y cómo hacerlo. Como nos dividimos las tareas conseguimos que nadie pisara el trabajo del otro, y esto facilitó el desarrollo continuo del proyecto, además de ayudarnos entre todos cuando había cierto desconocimiento sobre algún aspecto.
 
-A día de hoy la aplicación reconoce correctamente los cuadros, por lo que el objetivo principal estaría cubierto, y en cuanto a los objetivos secundarios que pusimos como la realidad virtual y los filtros también aunque no esta el estado que imaginábamos que conseguiriamos. Pero con más tiempo hubiéramos conseguido un mejor alcance del proyecto.
+A día de hoy la aplicación reconoce correctamente los cuadros, por lo que el objetivo principal estaría cubierto, y en cuanto a los objetivos secundarios que pusimos como la realidad virtual y los filtros también, aunque no en el estado que imaginábamos que conseguiríamos. Pero con más tiempo hubiéramos conseguido un mejor alcance del proyecto.
 
 En resumen, creemos que hemos conseguido los objetivos que nos propusimos, aunque con más tiempo y enfocando el proyecto con otras APIs, o con una base de datos con nuestros propios datos hubiéramos conseguido tener mejores resultados y subsanar mejor los problemas que se nos presentaron.
