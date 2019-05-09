@@ -12,20 +12,20 @@
 ### Introducción
 
 Busho es una aplicación para móvil Android, nativa, su misión es poder reconocer y dar información de un cuadro al usuario que la use. Para ello una vez abierta la aplicación, se apuntará al cuadro en cuestión con la cámara del móvil, y automáticamente reconocerá que cuadro es, dando información sobre el cuadro, el pintor... Su ámbito de aplicación idóneo son los museos, pero se puede usar en cualquier otro lugar que haya un cuadro al que poder apuntar con la cámara del móvil. También se podrá seleccionar una foto de la galería del móvil para su reconocimiento.
-Pero esta aplicación no solo reconocerá el cuadro, también sacará la información de este mediante Realidad Virtual, dando una experiencia superior que solo mostrándolo en el móvil. Por último, también habrá una función de juego en la aplicación, ya que se podrá poner filtros (similar a Snapchat), al cuadro que se esté apuntando, haciendo así una aplicación educativa, a la par que divertida. 
+Pero esta aplicación no solo reconocerá el cuadro, también sacará la información de este mediante realidad aumentada, dando una experiencia superior que solo mostrándolo en el móvil. Por último, también habrá una función de juego en la aplicación, ya que se podrá poner filtros (similar a Snapchat), al cuadro que se esté apuntando, haciendo así una aplicación educativa, a la par que divertida. 
 
 ### ¿Cómo instalar la aplicación?
 
 Para poder instalar nuestra aplicación es necesario instalar el framework de diseño de aplicaciones Android, **Android Studio**. Una vez instalado, habrá que abrir el proyecto, que se puede descargar desde GitHub, y conectar el móvil al ordenador con un cable USB. A continuación, ejecutar el proyecto en el móvil. Con esto se podrá probar el reconocedor de cuadros.
-La Realidad Aumentada y los filtros también se podrán probar desde el móvil pero es fundamental que dicho móvil tenga una API mayor a 24 y sea Android 7.0 o superior. Si no, será necesario crear un emulador en Android Studio y probar esos casos de uso en dicho emulador. Pero para ello es necesario que el emulador tenga una API mayor que 24.
+La realidad aumentada y los filtros también se podrán probar desde el móvil pero es fundamental que dicho móvil tenga una API mayor a 24 y sea Android 7.0 o superior. Si no, será necesario crear un emulador en Android Studio y probar esos casos de uso en dicho emulador. Pero para ello es necesario que el emulador tenga una API mayor que 24.
 
 ### Misión principal del proyecto
 
-Nuestra misión principal cuando comenzamos a desarrollar el proyecto fue crear una aplicación Android que facilitara al usuario el reconocimiento de cuadros mediante la cámara del móvil. Como añadido, también quisimos que la información que saliese del cuadro se viera reflejada mediante Realidad Virtual, además de añadir la opción de se pudieran poner filtros a los cuadros, algo similar a lo que hace la aplicación Snapchat. 
+Nuestra misión principal cuando comenzamos a desarrollar el proyecto fue crear una aplicación Android que facilitara al usuario el reconocimiento de cuadros mediante la cámara del móvil. Como añadido, también quisimos que la información que saliese del cuadro se viera reflejada mediante realidad aumentada, además de añadir la opción de se pudieran poner filtros a los cuadros, algo similar a lo que hace la aplicación Snapchat. 
 
 Las implementaciones que quisimos realizar se basan en estas 3 funciones básicas:
 * Reconocedor de imágenes utilizando la API Google Cloud Vision. Para ello, una vez se haga la foto, la app se comunica con dicha API para poder comparar la similitud en la base de datos de Google con la imagen enviada, devolviendo la API la que más parecido tenga junto a la información del cuadro en concreto.
-* Mostrar la información del cuadro mediante Realidad Aumentada con la API de de Google ARCore.
+* Mostrar la información del cuadro mediante realidad aumentada con la API de de Google ARCore.
 * Realizar la función de flitros mediante la API Snapchat Developers.
 
 Al desarrollar una aplicación Android se facilita la interacción del usuario con la aplicación debido a que nuestra propia app sugiere al usuario las funcionalidades que puede hacer, mediante botones intuitivos.
@@ -38,7 +38,9 @@ También cuenta con un desarrollador de la interfaz de usuario para facilitar la
 
 Para poder reconocer las imágenes lo hicimos mediante la API Google Cloud Vision utilizando tanto puntos de referencia como detección de páginas web, para poder determinar si la foto se trata de un cuadro o no.
 Con esa consulta, utilizamos JSON para poder recibir la información del cuadro una vez se haya enviado la imagen (que se envía mediante un mapa de bits), y luego tratando ese JSON más tarde.
-(completar ivan y paloma con lo vuestro)
+
+La información del cuadro mostrada mediante realidad aumentada la hemos implementado a través de la API ARCore de Google. Obtenemos el JSON devuelto por la API Google Cloud Vision y extraemos de él la información más relevante, como el título o el pintor. De esta manera, si el usuario elige la opción de ver la información en realidad aumentada, se abrirá de nuevo la cámara del móvil mostrando sobre la imagen la información relativa al cuadro que se acaba de detectar.
+(completar paloma con lo vuestro)
 
 ### Casos de uso
 
@@ -100,10 +102,10 @@ Las tareas en un principio se añadieron en la plataforma GitHub con los issues 
 Como conclusión creemos que hemos realizado un gran trabajo, debido a que hemos conseguido desarrollar la mayor parte de todo lo que nos propusimos desde un inicio.
 Encontramos con bastantes problemas a la hora de trabajar con las APIs, como la falta de documentación en cuanto a la API de filtros o la de realidad aumentada, pero sobre todo, la falta de ejemplos que hay de ambos. Aunque es cierto que algunas de las funciones que queríamos desarrollar no están tan pulidas como queríamos, debido a la falta de tiempo final que tuvimos y a desconocimiento de las APIs, estamos seguros de que con más tiempo hubiéramos conseguido terminar todos los objetivos que nos propusimos.
 
-Para nosotros este proyecto, nos ha ayudado sobretodo a ampliar conocimientos en base a cómo integrar diferentes APIs a un mismo proyecto y a adquirir conocimientos que en este momento son muy utilizados como el tema del reconocimiento o la realidad virtual.
+Para nosotros este proyecto, nos ha ayudado sobretodo a ampliar conocimientos en base a cómo integrar diferentes APIs a un mismo proyecto y a adquirir conocimientos que en este momento son muy utilizados como el tema del reconocimiento o la realidad aumentada.
 
 También nos hemos organizado muy bien durante el desarrollo de este, debido a que teníamos muy bien definido qué partes tenía que hacer cada uno y cómo hacerlo. Como nos dividimos las tareas conseguimos que nadie pisara el trabajo del otro, y esto facilitó el desarrollo continuo del proyecto, además de ayudarnos entre todos cuando había cierto desconocimiento sobre algún aspecto.
 
-A día de hoy la aplicación reconoce correctamente los cuadros, por lo que el objetivo principal estaría cubierto, y en cuanto a los objetivos secundarios que pusimos como la realidad virtual y los filtros también, aunque no en el estado que imaginábamos que conseguiríamos. Pero con más tiempo hubiéramos conseguido un mejor alcance del proyecto.
+A día de hoy la aplicación reconoce correctamente los cuadros, por lo que el objetivo principal estaría cubierto, y en cuanto a los objetivos secundarios que pusimos como la realidad aumentada y los filtros también, aunque no en el estado que imaginábamos que conseguiríamos. Pero con más tiempo hubiéramos conseguido un mejor alcance del proyecto.
 
 En resumen, creemos que hemos conseguido los objetivos que nos propusimos, aunque con más tiempo y enfocando el proyecto con otras APIs, o con una base de datos con nuestros propios datos hubiéramos conseguido tener mejores resultados y subsanar mejor los problemas que se nos presentaron.
