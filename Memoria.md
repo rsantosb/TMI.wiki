@@ -82,7 +82,11 @@ En caso de que repitamos el proceso anterior, y hagamos una foto a algo que no d
 
 Para realizar este proceso, hemos combinado dos opciones al enviar la foto a la API de Google Cloud Vision. De esta manera, cuando se envíe la foto, se comprueban los resultados mediante la función puntos de referencia (LandsMarks) y detección web (Web Detection), y si ambos resultados coinciden, querrá decir que es un posible cuadro, en caso contrario, detectamos que el usuario no ha hecho una foto al cuadro y se lo hacemos saber como hemos visto anteriormente.
 
-#### Realidad Aumentada (ivan)
+#### Realidad Aumentada
+
+Este proyecto incluye realidad aumentada con el objetivo de acercar la información al usuario mediante tecnologías multimedia tradicionalmente menos utilizadas. De esta manera se podrá acceder a información relacionada con el cuadro consultado de una forma más dinámica y atractiva para los usuarios y aficionados al arte.
+
+Esta opción solamente estará disponible una vez se haya reconocido un cuadro correctamente. El procedimiento que hemos seguido es extraer del JSON que devuelve Google Cloud Vision la información más relevante del cuadro escaneado. Una vez que se ha cargado y mostrado en la aplicación la información del cuadro, como se puede observar en las imágenes superiores, se ha añadido una opción para poder ver parte de esta información en realidad aumentada. Si el usuario selecciona esta opción, la aplicación abre de nuevo la cámara del dispositivo para poder visualizar el cuadro y se proyecta sobre la imagen la información deseada.
 
 #### Filtros de imágenes (paloma)
 
@@ -96,6 +100,16 @@ La organización principal ha sido la división de tareas. Primero se analizó e
 Y cada uno de los integrantes realizó de manera independiente cada tarea, con el fin de no sobreescribir código y de que cada persona pudiera controlar y ejecutar su parte de código.
 
 Las tareas en un principio se añadieron en la plataforma GitHub con los issues correspondientes describiendo las tareas que se iban completando, sin embargo, al final como cada miembro tenía que realizar las tareas de manera independiente solo fue usado de manera informativa. Semanalmente se hacían reuniones para saber como se iba desarrollando el proyecto.
+
+### Continuación del proyecto
+
+Por ahora, las funcionalidades de este proyecto son las que hemos mencionado anteriormente: reconocimiento de cuadros, ilustración de la información mediante realidad aumentada y adición de filtros sobre los cuadros. Estas tareas podrían extenderse y perfeccionarse o incluso añadir otras nuevas.
+
+En el caso del reconocimiento de cuadros podría ampliarse la tarea del reconocimiento a otras entidades, como esculturas o música si seguimos en el ámbito del arte, o a cualquier otro tipo de reconocimiento si se quisiese crear una aplicación más general. Google Cloud Vision permite que esto sea un trabajo bastante sencillo gracias a la extensa documentación que ofrece y al excelente algoritmo de reconocimiento de imágenes que Google posee. La estructura del proyecto diferencia con claridad la parte del código destinada a cada una de las funcionalidades, así que simplemente habría que modificar el paquete orientado a esta funcionalidad y añadir los tipos de imágenes que se desean reconocer (ahora únicamente están seleccionados Landmarks y Web Detection, pero se pueden incluir todos los que sean necesarios).
+
+En cuanto a la realidad aumentada, está distribuida igualmente en un paquete destinado a esta funcionalidad, por lo que resulta sencillo saber qué parte del código debe ser modificada. En el estado actual solamente se muestra texto, pero podría ampliarse esta función añadiendo otro tipo de ilustraciones, como, por ejemplo, una foto del pintor del cuadro o cuadros relacionados con el que se está consultando. La tarea consistiría en realizar una búsqueda del objeto que se quiere representar, transformarlo para darle la extensión que precisa ARCore y representarla de la manera que el desarrollador crea más conveniente. Puede ser una tarea algo compleja si no se ha trabajado antes con este tipo de tecnología multimedia pero que gracias a la documentación que ofrece la API ARCore puede realizarse sin tener que modificar en gran medida el proyecto actual.
+
+En lo relativo a los filtros, la principal tarea con la que se podría continuar el proyecto es añadiendo los graciosos atributos a los cuadros del mismo modo que lo hace Snapchat, lo cual nos ha resultado imposible de implementar debido a la dificultad de encontrar una API apropiada para esta tarea. Recomendaríamos continuar con la búsqueda de una API apropiada para esta función a partir de la documentación que dejamos sobre los problemas que hemos tenido nosotros para intentar integrar en el proyecto aquellas que hemos encontrado .
 
 ### Conclusiones
 
