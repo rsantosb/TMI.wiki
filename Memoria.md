@@ -56,26 +56,26 @@ Para favorecer visualmente al usuario se han añadido colores, fondos y tipograf
 
 #### Reconocedor de cuadros
 
-Si en la pantalla principal mostrada anteriormente se pulsa el botón de reconocedor, la aplicación te redirigirá a la pantalla de a continuación, en donde a habrá un botón flotante abajo a la derecha para poder seccionar la foto que se va a tomar con la cámara o seleccionar una foto de la galería del propio móvil:
+Si en la pantalla principal mostrada anteriormente se pulsa el botón de reconocedor, la aplicación te redirigirá a la pantalla que se puede ver la siguiente imagen, donde hay un botón flotante en la parte inferior derecha para poder seccionar la foto que queremos reconocer. Puede ser que se tome con la cámara o seleccionar una foto de la galería del propio móvil:
 
 <img src="https://user-images.githubusercontent.com/47639466/57151650-bdb72680-6dd1-11e9-9c1f-a3b649acbd75.png" width="300" height="500" />
 <img src="https://user-images.githubusercontent.com/47639466/57151713-e2130300-6dd1-11e9-8dd4-24970a27a24f.png" width="300" height="500" />
 
-Si por ejemplo selecciona la cámara, se abrirá la cámara del dispositivo móvil. Para ello se tendrá que haber dado permiso a la aplicación a permitir a acceder a la cámara del móvil.
-A continuación se tomará la foto del cuadro, respetando el brillo, y el enfoque de la foto para optimizar el reconocimiento del cuadro:
+En caso de seleccionar la cámara, se abrirá la cámara del dispositivo móvil. Para ello se tendrá que haber dado permiso a la aplicación a permitir a acceder a la cámara del móvil.
+A continuación, se tomará la foto del cuadro, habrá que tener cuidado con el brillo, y el enfoque de la foto para optimizar el reconocimiento del cuadro:
 
 <img src="https://user-images.githubusercontent.com/47639466/57151915-5fd70e80-6dd2-11e9-8c2a-3de600f42c6e.png" width="300" height="500" />
 
-Una vez se haya hecho la foto se convertirá en un mapa de bits y se enviará a la API de Google Cloud Vision para que pueda categorizar la foto. Tras el reconocimiento, devolverá un JSON con diferentes resultados y puntuaciones de todos ellos. Nosotros mostramos el que más puntuación tenga, debido a que este suele ser el resultado que más acierto suele tener.
-Después de conseguir el resultado devolvemos mediante WebView la página de la wikipedia buscando en ella dicho resultado seleccionado.
+Una vez se haya hecho la foto, se convertirá en un mapa de bits y se enviará a la API de Google Cloud Vision para que pueda categorizar la foto. Tras el reconocimiento, devolverá un JSON con diferentes resultados y puntuaciones de todos ellos. Nosotros mostramos el que más puntuación tenga, debido a que este suele ser el resultado que más acierto suele tener.
+Después de conseguir el resultado devolvemos mediante una WebView la página de la wikipedia buscando en ella el resultado seleccionado.
 El resultado se puede observar en la siguiente imagen, donde se puede ver la foto que hemos realizado, el nombre del cuadro y toda la información de este, pudiendo bajar en la pantalla debido a la mucha información que se posee:
 
 <img src="https://user-images.githubusercontent.com/47639466/57152214-1c30d480-6dd3-11e9-9ca2-87f82d47fdd1.png" width="300" height="500" />
 <img src="https://user-images.githubusercontent.com/47639466/57152217-1fc45b80-6dd3-11e9-9f85-e4d684a68a63.png" width="300" height="500" />
 <img src="https://user-images.githubusercontent.com/47639466/57152224-2226b580-6dd3-11e9-8dd2-b10b68c272b6.png" width="300" height="500" />
 
-Como se puede observar, en todo momento seguirá apareciendo el botón flotante, para poder seccionar otro cuadro.
-En caso de que repitamos el proceso anterior, y hagamos una foto a algo que no detecte que es un cuadro, se notificará al usuario como se puede ver en la siguiente imagen que se envía una foto en negro:
+Como se puede apreciar, en todo momento seguirá apareciendo el botón flotante, para poder seccionar otro cuadro.
+En caso de que repitamos el proceso anterior, y hagamos una foto a algo que no detecte que es un cuadro, se notificará al usuario tal y como se puede ver en la siguiente imagen en la que se envía una foto en negro:
 
 <img src="https://user-images.githubusercontent.com/47639466/57152379-a9742900-6dd3-11e9-8684-77679143564a.png" width="300" height="500" />
 <img src="https://user-images.githubusercontent.com/47639466/57152375-a5e0a200-6dd3-11e9-9b2a-db8ce451c442.png" width="300" height="500" />
@@ -84,7 +84,7 @@ Para realizar este proceso, hemos combinado dos opciones al enviar la foto a la 
 
 #### Realidad Aumentada
 
-Este proyecto incluye realidad aumentada con el objetivo de acercar la información al usuario mediante tecnologías multimedia tradicionalmente menos utilizadas. De esta manera se podrá acceder a información relacionada con el cuadro consultado de una forma más dinámica y atractiva para los usuarios y aficionados al arte.
+Este proyecto incluye realidad aumentada con el objetivo de acercar la información al usuario mediante tecnologías multimedia tradicionalmente menos utilizadas pero en auge. De esta manera, se podrá acceder a información relacionada con el cuadro consultado de una manera más dinámica y atractiva para los usuarios y aficionados al arte.
 
 Esta opción solamente estará disponible una vez se haya reconocido un cuadro correctamente. El procedimiento que hemos seguido es extraer del JSON que devuelve Google Cloud Vision la información más relevante del cuadro escaneado. Una vez que se ha cargado y mostrado en la aplicación la información del cuadro, como se puede observar en las imágenes superiores, se ha añadido una opción para poder ver parte de esta información en realidad aumentada. Si el usuario selecciona esta opción, la aplicación abre de nuevo la cámara del dispositivo para poder visualizar el cuadro y se proyecta sobre la imagen la información deseada.
 
@@ -96,10 +96,10 @@ Esta opción solamente estará disponible una vez se haya reconocido un cuadro c
 
 ### Organización
 
-La organización principal ha sido la división de tareas. Primero se analizó entre todos los integrantes todos los casos de uso que habría que realizar y se dividieron en 3 grandes bloques, reconocimiento del cuadro, realidad aumentada y filtros.
+La organización principal ha sido la división de tareas. Primero se analizó entre todos los integrantes todos los casos de uso que habría que realizar y se dividieron en 3 grandes bloques, reconocimiento de cuadros, realidad aumentada y filtros.
 Y cada uno de los integrantes realizó de manera independiente cada tarea, con el fin de no sobreescribir código y de que cada persona pudiera controlar y ejecutar su parte de código.
 
-Las tareas en un principio se añadieron en la plataforma GitHub con los issues correspondientes describiendo las tareas que se iban completando, sin embargo, al final como cada miembro tenía que realizar las tareas de manera independiente solo fue usado de manera informativa. Semanalmente se hacían reuniones para saber como se iba desarrollando el proyecto.
+Las tareas en un principio se añadieron en la plataforma GitHub con los issues correspondientes describiendo las tareas que se iban completando, sin embargo, al final como cada miembro tenía que realizar las tareas de manera independiente solo fue usado de manera informativa. Semanalmente se hacían reuniones para saber cómo se iba desarrollando el proyecto.
 
 ### Continuación del proyecto
 
