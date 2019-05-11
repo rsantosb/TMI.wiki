@@ -26,7 +26,7 @@ Nuestra misión principal cuando comenzamos a desarrollar el proyecto fue crear 
 Las implementaciones que quisimos realizar se basan en estas 3 funciones básicas:
 * Reconocedor de imágenes utilizando la API Google Cloud Vision. Para ello, una vez se haga la foto, la app se comunica con dicha API para poder comparar la similitud en la base de datos de Google con la imagen enviada, devolviendo la API la que más parecido tenga junto a la información del cuadro en concreto.
 * Mostrar la información del cuadro mediante realidad aumentada con la API de de Google ARCore.
-* Realizar la función de flitros mediante la API Snapchat Developers.
+* Realizar la función de flitros mediante la API Lens de Snapchat.
 
 Al desarrollar una aplicación Android se facilita la interacción del usuario con la aplicación debido a que nuestra propia app sugiere al usuario las funcionalidades que puede hacer, mediante botones intuitivos.
 Más adelante se desarrollará las funcionalidades en profundidad.
@@ -88,11 +88,45 @@ Este proyecto incluye realidad aumentada con el objetivo de acercar la informaci
 
 Esta opción solamente estará disponible una vez se haya reconocido un cuadro correctamente. El procedimiento que hemos seguido es extraer del JSON que devuelve Google Cloud Vision la información más relevante del cuadro escaneado. Una vez que se ha cargado y mostrado en la aplicación la información del cuadro, como se puede observar en las imágenes superiores, se ha añadido una opción para poder ver parte de esta información en realidad aumentada. Si el usuario selecciona esta opción, la aplicación abre de nuevo la cámara del dispositivo para poder visualizar el cuadro y se proyecta sobre la imagen la información deseada.
 
-#### Filtros de imágenes (paloma)
+#### Filtros de imágenes 
+
+Una de nuestras motivaciones era acercar la cultura a nuestros usuarios y no solo de una manera teórica o histórica sino también de "postureo" o de divertida. Se nos ocurrió la idea de poder crear una especie de Snapchat en nuestra aplicación para que todo el mundo se lo pasase bien añadiendo filtros a los cuadros. 
+
+A la hora de implementarlo se ha probado de diferentes maneras sin llegar a buen puerto en ningún caso; a causa de la poca experiencia con Android de algunos integrantes del grupo y de la falta de documentación y ejemplos de las APIs empleadas. Aunque hemos aprendido a buscar documentación y a encontrar APIs.
+
+También comentar como un punto muy interesante que casi todas las búsquedas de una API que añadiese filtros en imágenes lo que te enseñaban era cómo crear tus propios filtros usando librerías para crear gráficos en tu aplicación y también encontrábamos muchas aplicaciones dedicadas al diseño de las máscaras y filtros pero sin posibilidad de integrarlos, los creas y los exportas. 
+
+Ahora vamos a contar un poco el proceso seguido: 
+
+El primero de nuestros problemas fue que perdimos mucho tiempo intentando integrar esta funcionalidad, precisamente usando la API Lens de Snapchat.
+Esta API se puede encontrar en: https://lensstudio.snapchat.com/api/
+Tras mucha investigación e intentos de integración descubrimos que realmente lo que proporciona Snapchat no es más que una cámara para añadirla en tu aplicación pero aún teniendo documentación para añadir la cámara no fuimos capaces. Tampoco encontramos ningún ejemplo donde se hubiera incluido esta cámara en un proyecto Android.
+
+Tras descartar esta API ya entrado el proyecto comenzamos una nueva búsqueda de API. 
+
+Seguimos empeñados en usar Snapchat ya que entendimos que de alguna manera tendrían que dar ese servicio. Encontramos lo que llaman SnapKit. Aparentemente también fácil de integrar y de usar. Creamos una aplicación en Snapchat y comenzamos a mirar ejemplos para integrarlo. Todos los ejemplos en nuestros ordenadores no funcionaban. Intentamos crear un ejemplo de cero siguiendo la API de SnapKit https://docs.snapchat.com/docs pero hiciésemos lo que hiciésemos no lográbamos que la aplicación hiciese nada. 
+
+Después de un tiempo insistiendo decidimos descartar también esta API y seguir buscando.
+
+Más adelante, encontramos una que parecía bastante buena para lo que queríamos que se llama: DeepAR. Podemos ver información sobre esta en su web: https://www.deepar.ai/
+En su web podemos ver que anuncian que Android es una de las plataformas con las que trabajan. Esta API es de pago 
+y nos daban una muestra gratuita de 30 días. Al tratarse de 4 en el grupo decidimos intentarlo; tras ponernos en contacto con ellos, tardaron un tiempo en contestarnos, nos enviaron un contrato para rellenar con datos de una empresa que nosotros no teníamos. Volvimos a ponernos en contacto con ellos para explicarles la situación y que no teníamos empresa y nos volvieron a enviar el contrato para rellenarlo. 
+
+Desistimos y buscamos nuevas alternativas en las que ya renunciábamos a que los filtros fuesen animados y simplemente metiésemos filtros de luces o colores par las imágenes. Encontramos dos PhotoFiltersSDK y Photo Filter for Android. 
+
+Respecto al Photo Filter for Android, podemos encontrar la documentación en: https://github.com/mukeshsolanki/photofilter cuando intentamos ejecutar el proyecto de ejemplo que propone su creador nos daba errores de dependencias en Android Studio y tras solucionar todas e instalar todos los paquetes que exigía, pasábamos una foto y no aplicaba filtros. 
+
+Respecto a PhotoFiltersSDK, no llegamos a intentar implementarlo simplemente vimos que había poca documentación para usarla y lo dejamos en la recámara para volver si fuese necesario. Se puede ver la documentación en: https://github.com/Zomato/AndroidPhotoFilters
+
+Por último intentamos usar ARCore para crear aunque fuese una zona para poner stickers o pegatinas en las imágenes pero por falta de tiempo no se ha llegado a buen puerto.
+
+Como conclusiones de esta parte, hemos descubierto que la parte de investigación de las APIs es fundamental en un proyecto. También creemos que es muy recomendable ser muy experto en un lenguaje para comenzar a emplear APIs ya que en nuestro caso, el encargado de la parte de filtros sabía únicamente los conceptos básicos de Android y le costaba muchísimo cada intento de integración. 
 
 ### Problemas
 
 * **Reconocedor de imágenes**: aunque en la mayoría de las ocasiones funciona correctamente, algunas veces detecta el cuadro con otro nombre diferente. Aunque esto no es problema al ver el título del cuadro, si que lo es para devolver la información del cuadro, debido a que dependemos de la información de la wikipedia para mostrar esa información y en ocasiones no existe un artículo con el nombre devuelto. Lo malo es que no habría solución a esto último, habría que buscar una solución de contingencia como crear una base de datos, para que cuando reconozca el cuadro, dependiendo de los posibles nombres que pueda devolver la API del cuadro, buscar el cuadro en la base de datos y devolver la información directamente (para ello se debería haber insertado esa información a mano en la base de datos).
+
+* **Filtros**: todos los problemas con los filtros ya se han descrito en el apartado del desarrollo de la misma.
 
 ### Organización
 
@@ -109,7 +143,8 @@ En el caso del reconocimiento de cuadros podría ampliarse la tarea del reconoci
 
 En cuanto a la realidad aumentada, está distribuida igualmente en un paquete destinado a esta funcionalidad, por lo que resulta sencillo saber qué parte del código debe ser modificada. En el estado actual solamente se muestra texto, pero podría ampliarse esta función añadiendo otro tipo de ilustraciones, como, por ejemplo, una foto del pintor del cuadro o cuadros relacionados con el que se está consultando. La tarea consistiría en realizar una búsqueda del objeto que se quiere representar, transformarlo para darle la extensión que precisa ARCore y representarla de la manera que el desarrollador crea más conveniente. Puede ser una tarea algo compleja si no se ha trabajado antes con este tipo de tecnología multimedia pero que gracias a la documentación que ofrece la API ARCore puede realizarse sin tener que modificar en gran medida el proyecto actual.
 
-En lo relativo a los filtros, la principal tarea con la que se podría continuar el proyecto es añadiendo los graciosos atributos a los cuadros del mismo modo que lo hace Snapchat, lo cual nos ha resultado imposible de implementar debido a la dificultad de encontrar una API apropiada para esta tarea. Recomendaríamos continuar con la búsqueda de una API apropiada para esta función a partir de la documentación que dejamos sobre los problemas que hemos tenido nosotros para intentar integrar en el proyecto aquellas que hemos encontrado .
+En lo relativo a los filtros, la principal tarea con la que se podría continuar el proyecto es añadiendo los graciosos atributos a los cuadros del mismo modo que lo hace Snapchat, lo cual nos ha resultado imposible de implementar debido a la dificultad de encontrar una API apropiada para esta tarea. 
+Recomendaríamos continuar intentando la integración con SnapKit o con la que nosotros dejamos en la recámara PhotoFiltersSDK o comenzar con una nueva búsqueda de una API apropiada para esta función a partir de la documentación que dejamos sobre los problemas que hemos tenido nosotros para intentar integrar en el proyecto aquellas que hemos encontrado. También recomendamos que quien quiera dedicarse a esta parte conozca muy bien Android para que no se encuentre con un stopper por esa parte.
 
 ### Conclusiones
 
