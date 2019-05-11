@@ -67,7 +67,7 @@ A continuación, se tomará la foto del cuadro, habrá que tener cuidado con el 
 <img src="https://user-images.githubusercontent.com/47639466/57151915-5fd70e80-6dd2-11e9-8c2a-3de600f42c6e.png" width="300" height="500" />
 
 Una vez se haya hecho la foto, se convertirá en un mapa de bits y se enviará a la API de Google Cloud Vision para que pueda categorizar la foto. Tras el reconocimiento, devolverá un JSON con diferentes resultados y puntuaciones de todos ellos. Nosotros mostramos el que más puntuación tenga, debido a que este suele ser el resultado que más acierto suele tener.
-Después de conseguir el resultado devolvemos mediante una WebView la página de la wikipedia buscando en ella el resultado seleccionado.
+Después de conseguir el resultado devolvemos mediante una WebView la página de la Wikipedia buscando en ella el resultado seleccionado.
 El resultado se puede observar en la siguiente imagen, donde se puede ver la foto que hemos realizado, el nombre del cuadro y toda la información de este, pudiendo bajar en la pantalla debido a la mucha información que se posee:
 
 <img src="https://user-images.githubusercontent.com/47639466/57152214-1c30d480-6dd3-11e9-9ca2-87f82d47fdd1.png" width="300" height="500" />
@@ -86,7 +86,13 @@ Para realizar este proceso, hemos combinado dos opciones al enviar la foto a la 
 
 Este proyecto incluye realidad aumentada con el objetivo de acercar la información al usuario mediante tecnologías multimedia tradicionalmente menos utilizadas pero en auge. De esta manera, se podrá acceder a información relacionada con el cuadro consultado de una manera más dinámica y atractiva para los usuarios y aficionados al arte.
 
-Esta opción solamente estará disponible una vez se haya reconocido un cuadro correctamente. El procedimiento que hemos seguido es extraer del JSON que devuelve Google Cloud Vision la información más relevante del cuadro escaneado. Una vez que se ha cargado y mostrado en la aplicación la información del cuadro, como se puede observar en las imágenes superiores, se ha añadido una opción para poder ver parte de esta información en realidad aumentada. Si el usuario selecciona esta opción, la aplicación abre de nuevo la cámara del dispositivo para poder visualizar el cuadro y se proyecta sobre la imagen la información deseada.
+Como es evidente, tan solo se podrá tener acceso a esta función si se ha reconocido un cuadro correctamente. Una vez reconocido, la aplicación muestra, junto al título del cuadro y la información extraída de la Wikipedia, un botón situado en la parte superior de la pantalla en el que se puede leer "Ver información en Realidad Aumentada", el cual se puede pulsar para abrir de nuevo la cámara y probar esta funcionalidad.
+
+Al abrir la cámara del dispositivo, el usuario ve junto al cuadro que acaba de consultar (enfocándolo con la cámara) la información relativa a este. En concreto verá su título y el nombre del artista.
+
+Para que esto se produzca se ha utilizado la API ARCore, como se ha mencionado anteriormente, junto a Sceneform, una herramienta muy ligada a esta API que posibilita el diseño, la creación y la visualización de imágenes, textos y objetos en 3D para su proyección en realidad aumentada sin tener que utilizar herramientas de diseño como OpenGL.
+
+Para poder mostrar una imagen en realidad aumentada con Sceneform es necesario transformarla previamente dándole la extensión necesaria para tal fin. En este caso, hacemos uso de un objeto de la clase ViewRenderable, el cual es capaz de renderizar un objeto asociado a él. La forma en que hemos conseguido que el objeto mostrado sea texto ha sido mediante un TextView. Hemos creado un layout que contiene un único TextView y ha sido este layout el que hemos asociado al objeto ViewRenderable, que al renderizarse muestra el contenido del TextView. El contenido de este TextView es el título y el artista del cuadro reconocido, logrando así que, finalmente, el usuario pueda apuntar al cuadro con la cámara del dispositivo y visualizar a su vez su título y su autor de una manera sencilla, cómoda y haciendo uso de las novedosas tecnologías multimedia.
 
 #### Filtros de imágenes 
 
@@ -124,7 +130,19 @@ Como conclusiones de esta parte, hemos descubierto que la parte de investigació
 
 ### Problemas
 
-* **Reconocedor de imágenes**: aunque en la mayoría de las ocasiones funciona correctamente, algunas veces detecta el cuadro con otro nombre diferente. Aunque esto no es problema al ver el título del cuadro, si que lo es para devolver la información del cuadro, debido a que dependemos de la información de la wikipedia para mostrar esa información y en ocasiones no existe un artículo con el nombre devuelto. Lo malo es que no habría solución a esto último, habría que buscar una solución de contingencia como crear una base de datos, para que cuando reconozca el cuadro, dependiendo de los posibles nombres que pueda devolver la API del cuadro, buscar el cuadro en la base de datos y devolver la información directamente (para ello se debería haber insertado esa información a mano en la base de datos).
+* **Reconocedor de imágenes**: aunque en la mayoría de las ocasiones funciona correctamente, algunas veces detecta el cuadro con otro nombre diferente. Aunque esto no es problema al ver el título del cuadro, si que lo es para devolver la información del cuadro, debido a que dependemos de la información de la Wikipedia para mostrar esa información y en ocasiones no existe un artículo con el nombre devuelto. Lo malo es que no habría solución a esto último, habría que buscar una solución de contingencia como crear una base de datos, para que cuando reconozca el cuadro, dependiendo de los posibles nombres que pueda devolver la API del cuadro, buscar el cuadro en la base de datos y devolver la información directamente (para ello se debería haber insertado esa información a mano en la base de datos).
+
+* **Realidad aumentada**: el primer reto que suponía utilizar esta tecnología era el desconocimiento de todo el equipo sobre la misma. Rápidamente, decidimos usar la API de Google por tener mucha documentación y tener una excelente integración con Android.
+
+Aunque ya habíamos trabajado con Android anteriormente, desde el principio nos dimos cuenta de que esta tecnología requería unos conocimientos de programación Android algo más avanzados de los que nosotros poseíamos, pero eso no iba a ser inconveniente para lanzarnos a aprender nuevas tecnologías.
+
+Partimos de ejemplos que Google proporciona para hacer la primera toma de contacto con ARCore y con Sceneform, y aquí nos dimos cuenta del principal problema que nos ha acompañado durante todo el desarrollo: para poder probar la aplicación necesitábamos un dispositivo que soportara la ejecución de ARCore, y ninguno de nosotros tenía un móvil capaz de hacerlo. En el siguiente enlace podemos ver un [listado de los dispositivos capaces de soportar ARCore](https://developers.google.com/ar/discover/supported-devices).
+
+Para solventar este inconveniente utilizamos el emulador que incorpora Android Studio para poder ejecutar la aplicación y comprobar cómo funcionaba el proyecto que ofrecía Google. El proyecto se ejecutaba y la aplicación se iniciaba, pero la realidad aumentada no aparecía por ningún sitio. Pensábamos que era porque no sabíamos cómo funcionaba la aplicación y la estábamos probando de manera incorrecta, pero más tarde descubrimos que, a pesar de que el emulador utilizado está incluido en los dispositivos que soportan ARCore (Google Pixel 2) y que lo habíamos configurado correctamente según ponía en los manuales, este tampoco era capaz de ejecutar la realidad aumentada tal y como era de esperar. Además, al no tener el emulador una cámara física, su uso no era sencillo, se simulaba mostrando una habitación virtual sobre la que se debería proyectar la realidad aumentada. Finalmente, nos vimos a ciegas sin poder hacer pruebas en ningún dispositivo.
+
+Sin un móvil para poder depurar los ejemplos de Google no nos resultaba sencillo saber la funcionalidad de cada parte del código, ya que como hemos dicho, su comprensión no era sencilla. Pasamos a hacerlo de la manera tradicional, estudiarnos la documentación de la API y tratar de hacer la aplicación desde cero sin partir de ningún proyecto que hiciese de plantilla. Tras mucho leer, investigar y probar, finalmente hicimos un proyecto que seguía todos los pasos necesarios para ejecutar ARCore y mostrar texto en realidad aumentada, aunque seguíamos sin poder ejecutarlo en un móvil y sin comprobar que realmente habíamos llegado a una solución correcta.
+
+Por fin, a última hora, tuvimos acceso a un móvil en el que nos era posible ejecutar la aplicación y comprobar que, salvo algunos detalles que tuvimos que corregir, todo funcionaba como deseábamos.
 
 * **Filtros**: todos los problemas con los filtros ya se han descrito en el apartado del desarrollo de la misma.
 
