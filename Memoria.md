@@ -93,7 +93,9 @@ Al abrir la cámara del dispositivo, el usuario ve junto al cuadro que acaba de 
 Para que esto se produzca se ha utilizado la API ARCore, como se ha mencionado anteriormente, junto a Sceneform, una herramienta muy ligada a esta API que posibilita el diseño, la creación y la visualización de imágenes, textos y objetos en 3D para su proyección en realidad aumentada sin tener que utilizar herramientas de diseño como OpenGL.
 
 Para poder mostrar una imagen en realidad aumentada con Sceneform es necesario transformarla previamente dándole la extensión necesaria para tal fin. En este caso, hacemos uso de un objeto de la clase ViewRenderable, el cual es capaz de renderizar un objeto asociado a él. La forma en que hemos conseguido que el objeto mostrado sea texto ha sido mediante un TextView. Hemos creado un layout que contiene un único TextView y ha sido este layout el que hemos asociado al objeto ViewRenderable, que al renderizarse muestra el contenido del TextView. El contenido de este TextView es el título y el artista del cuadro reconocido, logrando así que, finalmente, el usuario pueda apuntar al cuadro con la cámara del dispositivo y visualizar a su vez su título y su autor de una manera sencilla, cómoda y haciendo uso de las novedosas tecnologías multimedia.
+
 A continuación se puede observar una imagen de la visualización de la realidad aumentada:
+
 <img src="https://user-images.githubusercontent.com/47639466/57587211-c7dbd200-7501-11e9-8ac6-f68382faed6c.jpg" width="300" height="500" />
 
 #### Filtros de imágenes 
